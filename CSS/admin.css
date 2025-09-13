@@ -1,0 +1,333 @@
+@import url('Component.css');
+@import url('style.css');
+
+/*admin_user.css*/
+/* Manage Users Page*/
+
+.body {
+    font-family: 'Rubik', sans-serif;
+    background-color: var(--white);
+    margin: 0;
+    padding: 0;
+}
+
+.admin-users {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color:var(--white);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--black);
+}
+
+/* Messages */
+.msg {
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border-radius: 5px;
+    background-color: #dff0d8;
+    color: #3c763d;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* User Table */
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    font-size: 0.95rem;
+}
+
+.user-table th,
+.user-table td {
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.user-table th {
+    background-color: #444;
+    color: #fff;
+    font-weight: 500;
+}
+
+.user-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Badges */
+.badge {
+    padding: 0.3rem 0.7rem;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.badge-active {
+    background-color: #2ecc71;
+}
+
+.badge-inactive {
+    background-color: #f39c12;
+}
+
+/* Actions Buttons */
+.actions .btn {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    margin: 0 0.2rem;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+/* Delete Button */
+.btn-delete {
+    background-color: #e74c3c;
+    color: #fff;
+}
+
+.btn-delete:hover {
+    opacity: 0.85;
+}
+
+/* Deactivate Button */
+.btn-deactivate {
+    background-color: #f39c12;
+    color: #fff;
+}
+
+.btn-deactivate:hover {
+    opacity: 0.85;
+}
+
+/* Activate Button */
+.btn-activate {
+    background-color: #2ecc71;
+    color: #fff;
+}
+
+.btn-activate:hover {
+    opacity: 0.85;
+}
+
+/* Admin Protected */
+.actions b {
+    color: #444;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .user-table th,
+    .user-table td {
+        padding: 0.6rem;
+        font-size: 0.85rem;
+    }
+    
+    .actions .btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.75rem;
+    }
+}
+/*admin_home.css*/
+
+/* Admin Recipes Grid */
+.admin_home .box-container {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, 35rem);
+   gap: 1.5rem;
+   justify-content: center;
+   align-items: flex-start;
+   padding: 2rem;
+}
+
+/* Dashboard Section */
+.dashboard {
+   padding: 2rem;
+   max-width: 1200px;
+   margin: 0 auto;
+}
+
+.dashboard .title {
+   text-align: center;
+   font-size: 2.5rem;
+   font-weight: bold;
+   margin-bottom: 2rem;
+   color: var(--black);
+}
+
+/* Admin Home Recipes Grid */
+.admin_home {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, 35rem);
+   gap: 1.5rem;
+   justify-content: center;
+   align-items: flex-start;
+}
+
+/* Card Style */
+.admin_home .box {
+   padding: 2rem;
+   text-align: center;
+   border: var(--border);
+   background-color: var(--white);
+   box-shadow: var(--box-shadow);
+   border-radius: .5rem;
+   position: relative;
+   transition: transform 0.2s ease-in-out;
+}
+
+.admin_home .box:hover {
+   transform: translateY(-5px);
+}
+
+.admin_home .box img {
+   width: 100%;
+   height: auto;       /* let height adjust automatically */
+   object-fit: contain; /* show full image */
+   margin-bottom: 1rem;
+   border-radius: .5rem;
+   display: block;     /* removes inline gaps */
+}
+
+/* Recipe Name */
+.admin_home .box .name {
+   font-size: 2rem;
+   color: var(--black);
+   padding: 1rem 0;
+   font-weight: 600;
+}
+
+/* Status */
+.admin_home .box p {
+   font-size: 1.4rem;
+   margin: .5rem 0;
+   color: var(--light-color);
+}
+
+.admin_home .box span {
+   font-weight: bold;
+}
+
+.admin_home .box .btn:hover {
+   background-color: var(--black);
+   color: var(--white);
+}
+
+.admin_home .box .delete-btn:hover {
+   background-color: var(--black);
+}
+
+/* Empty Message */
+.empty {
+   grid-column: 1/-1;
+   text-align: center;
+   font-size: 1.6rem;
+   color: var(--light-color);
+   padding: 2rem;
+}
+
+
+/*admin_comments.css*/
+
+/* General styles scoped to admin comments section */
+.admin-comments-section {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    color: #333;
+}
+
+.admin-comments-section h2 {
+    text-align: center;
+    color: #444;
+    margin-bottom: 2rem;
+}
+
+/* Individual comment box */
+.admin-comments-section .comment-box {
+    background-color: #f1f1f1;
+    border-left: 4px solid #848b05;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.admin-comments-section .comment-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Comment header (username) */
+.admin-comments-section .comment-header {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+/* Comment text */
+.admin-comments-section .comment-box p {
+    margin: 0 0 0.8rem 0;
+    line-height: 1.5;
+}
+
+/* Delete button */
+.admin-comments-section .delete-btn {
+    display: inline-block;
+    background-color: #e74c3c;
+    color: #fff;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.admin-comments-section .delete-btn:hover {
+    background-color: #c0392b;
+}
+
+/* Back button */
+.admin-comments-section .btn {
+    display: inline-block;
+    background-color: #848b05;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.admin-comments-section .btn:hover {
+    background-color: #6b6e04;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .admin-comments-section {
+        padding: 1.5rem;
+        margin: 1.5rem;
+    }
+
+    .admin-comments-section .comment-box {
+        padding: 0.8rem 1rem;
+    }
+}
+
